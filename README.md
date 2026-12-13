@@ -1,4 +1,4 @@
-# Bộ công cụ KS — bản cài
+# KSVTools — bản cài
 
 Tải **một lần** được cả 7 công cụ chạy trên Windows của KSV Tools (https://ksvtools.io.vn), mở từ một cửa sổ chung:
 
@@ -11,10 +11,10 @@ Kích hoạt tài khoản một lần là dùng được mọi công cụ.
 
 ## Tải về
 
-Vào **[Releases](../../releases/latest)**, ở mục *Assets* bấm **BoCongCuKS.zip** (khoảng 390 MB). Không cần tài khoản GitHub.
+Vào **[Releases](../../releases/latest)**, ở mục *Assets* bấm **KSVTools.zip** (khoảng 390 MB). Không cần tài khoản GitHub.
 
 1. Giải nén cả thư mục ra ổ đĩa (bấm chuột phải → *Extract All*). Không chạy thẳng trong file nén.
-2. Bấm đúp **Bộ công cụ KS.exe**. Nếu Windows báo "Windows protected your PC", bấm **More info → Run anyway**.
+2. Bấm đúp **KSVTools.exe**. Nếu Windows báo "Windows protected your PC", bấm **More info → Run anyway**.
 3. Lần đầu: đăng nhập bằng tài khoản KSV Tools đã được duyệt, tối đa 2 máy mỗi tài khoản.
 
 Kết quả của công cụ chỉ để hỗ trợ; người dùng tự kiểm tra trước khi dùng.
